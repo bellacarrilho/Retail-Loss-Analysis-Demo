@@ -2,7 +2,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 # Ler os dados
-df = pd.read_csv('dados.csv')
+df = pd.read_csv('dados_demo.csv')
 
 # Agrupar por corredor
 perdas = df.groupby('Corridor')['Loss_Value'].sum().sort_values(ascending=False)
