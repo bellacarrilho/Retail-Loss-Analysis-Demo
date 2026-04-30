@@ -1,0 +1,5 @@
+Date,Corridor,Item_Category,Loss_Value,Reason
+2026-01-01,Zone_A,Furniture,50.00,Handling
+2026-01-02,Zone_B,Decor,25.50,Dropped
+2026-01-03,Zone_A,Furniture,45.00,Handling
+2026-01-04,Zone_C,Storage,60.00,Packaging
